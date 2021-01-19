@@ -1,0 +1,43 @@
+Welcome to the Learning_R wiki!
+To Install package
+install.packages("ggplot2")
+install.packages("MASS") - Modern Applied Statistics using S-plues
+
+**Get Help for package**
+library(help=dplyr)
+
+cleaning up variable assignment before starting new program
+rm()
+rm(x,y,z)
+
+Clear the screen
+ctrl + L
+quit
+q()
+
+Free software: R studio, Tinn R
+
+
+> prompt sign in R
+Assignment operator <- or =
+
+Calculation
+BODMAS - Bracket, of, Division, Multiplication, Addition, and Subtraction
+
+= Calculation with Data Vector
+
+
+Always use c() to calculate data vector
+> min(3,4,5,7)
+[1] 3
+> min(c(3,4,5,6))
+[1] 3
+prod(c(36,5,7,8))
+> abs(c(-2,-5))
+[1] 2 5
+
+> mean(1,2)  -- Wrong
+[1] 1
+> mean(c(1,2)) -- Correct Always use with C
+[1] 1.5
+> 
