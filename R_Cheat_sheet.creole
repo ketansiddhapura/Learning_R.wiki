@@ -41,3 +41,9 @@ prod(c(36,5,7,8))
 > mean(c(1,2)) -- Correct Always use with C
 [1] 1.5
 > 
+
+**Bivariate plots:**
+shows the relation between two variables
+two data vectors(x,y)
+plot(x,y,type)
+
